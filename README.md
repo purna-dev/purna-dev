@@ -1,48 +1,41 @@
 <img src="./kolkata.svg" width="100%" alt="Purna Chandra Saren, software engineer in Kolkata. A yellow taxi crosses Howrah Bridge at dusk as a ferry passes below.">
 
+<h2 align="center">Backend Engineering &amp; AI Workflows</h2>
+
 <p align="center">
-  <samp>
-    <a href="https://www.linkedin.com/in/purna-chandra-saren-0376b0392/">LinkedIn</a> &nbsp; / &nbsp;
-    <a href="https://github.com/purna-dev?tab=repositories">All repositories</a> &nbsp; / &nbsp;
-    <a href="https://github.com/purna-dev/purna-dev/blob/main/kolkata.svg?plain=1">How the header works</a>
-  </samp>
+  At <strong>Finarb</strong>, I build Python APIs and LangGraph workflows that power interactive dashboards in React.
 </p>
 
-My work at **Finarb** often starts with a PostgreSQL query and ends with a chart in React. In between, I build APIs in Python with FastAPI.
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" height="27" width="27" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg" height="27" width="27" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" height="27" width="27" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" height="27" width="27" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" height="27" width="27" alt="React" title="React">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" height="27" width="27" alt="Node.js" title="Node.js">
+</p>
 
-Lately I’ve been using LangChain and LangGraph to automate data processing and dashboard generation.
+## Selected Projects
 
-### Inside the code
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/purna-dev/Job-listing">Job Listings API</a></h3>
+      <p>Publish and edit job openings, then filter listings by job title and required skills.</p>
+      <p><code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
+      <a href="https://github.com/purna-dev/Job-listing/blob/main/controller/jobs.js">View search logic →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/purna-dev/fairbook---one-stop-paper-trading-platform.">Fairbook</a></h3>
+      <p>Follow market prices, build a watchlist and simulate trades in the browser.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>Zustand</code></p>
+      <a href="https://github.com/purna-dev/fairbook---one-stop-paper-trading-platform./blob/main/src/hooks/useMoney.ts">View currency logic →</a>
+    </td>
+  </tr>
+</table>
 
-**[Job listings API](https://github.com/purna-dev/Job-listing)** &nbsp; `Node.js` `Express` `MongoDB`  
-A job board backend for posting openings and finding them by title and skill.
-
-<details>
-<summary>If I select Python and React, does a job need both skills?</summary>
-
-A job that lists either skill will appear. The [search controller](https://github.com/purna-dev/Job-listing/blob/main/controller/jobs.js) splits the comma-separated filter into a list and passes it to MongoDB.
-
-```js
-skills: { $in: skillsArr }
-```
-
-Changing `$in` to `$all` would make the same search return only jobs that list both skills.
-
-</details>
-
-**[Fairbook](https://github.com/purna-dev/fairbook---one-stop-paper-trading-platform.)** &nbsp; `React` `TypeScript` `Zustand`  
-A browser-based market terminal for following prices, building a watchlist and practising trades with virtual money.
-
-<details>
-<summary>What changes when I switch from dollars to rupees?</summary>
-
-The paper trading ledger stays in USD. The [useMoney hook](https://github.com/purna-dev/fairbook---one-stop-paper-trading-platform./blob/main/src/hooks/useMoney.ts) reads the currency preference and exchange rate, then formats each value for display. Switching back leaves every simulated trade intact.
-
-[Read the currency notes](https://github.com/purna-dev/fairbook---one-stop-paper-trading-platform./blob/main/docs/COMPLETE_GUIDE.md#8-how-money--currency-work)
-
-</details>
-
-### More projects
-
-- [Customer behaviour analysis](https://github.com/purna-dev/Customer_Behaviour_Analysis) · Exploring shopping patterns with [Python](https://github.com/purna-dev/Customer_Behaviour_Analysis/blob/main/customer_behaviour.ipynb), SQL and Power BI.
-- [Institute LMS](https://github.com/purna-dev/lms_system-one-stop-slution-for-managing-you-institute) · A school management demo with separate [services](https://github.com/purna-dev/lms_system-one-stop-slution-for-managing-you-institute/tree/main/src/services) for attendance, scheduling and payments.
+<p align="center">
+  <a href="https://www.linkedin.com/in/purna-chandra-saren-0376b0392/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/purna-dev?tab=repositories">All repositories</a>
+</p>
