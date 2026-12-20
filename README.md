@@ -10,22 +10,38 @@ My engineering focus is on **system design and microservices**, particularly def
 
 ### Technologies I've worked with
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" height="27" width="27" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg" height="27" width="27" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" height="27" width="27" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" height="27" width="27" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" height="27" width="27" alt="React" title="React">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" height="27" width="27" alt="Node.js" title="Node.js">
-</p>
-
-| Area | Technologies |
-| --- | --- |
-| Backend | Python, FastAPI, Node.js, Express |
-| AI workflows | LangChain, LangGraph |
-| Databases | PostgreSQL, MongoDB, SQL |
-| Frontend | React, TypeScript, JavaScript |
-| Development tools | Git, GitHub |
+<table width="100%">
+  <tr>
+    <td width="400" valign="top">
+      <h4>Backend</h4>
+      <p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="22" height="22" alt="" title="Python" align="absmiddle">&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg" width="22" height="22" alt="" title="FastAPI" align="absmiddle">&nbsp;FastAPI</p>
+      <p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" width="22" height="22" alt="" title="Node.js" align="absmiddle">&nbsp;Node.js&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/express/64748B" width="22" height="22" alt="" title="Express" align="absmiddle">&nbsp;Express</p>
+    </td>
+    <td width="400" valign="top">
+      <h4>Frontend</h4>
+      <p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="22" height="22" alt="" title="React" align="absmiddle">&nbsp;React&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="22" height="22" alt="" title="TypeScript" align="absmiddle">&nbsp;TypeScript</p>
+      <p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="22" height="22" alt="" title="JavaScript" align="absmiddle">&nbsp;JavaScript</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="400" valign="top">
+      <h4>AI &amp; LLM Workflows</h4>
+      <p><img src="https://cdn.simpleicons.org/langchain/5D8C88" width="22" height="22" alt="" title="LangChain" align="absmiddle">&nbsp;LangChain</p>
+      <p><img src="https://cdn.simpleicons.org/langgraph/5D8C88" width="22" height="22" alt="" title="LangGraph" align="absmiddle">&nbsp;LangGraph</p>
+    </td>
+    <td width="400" valign="top">
+      <h4>Databases</h4>
+      <p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="22" height="22" alt="" title="PostgreSQL" align="absmiddle">&nbsp;PostgreSQL&nbsp;&nbsp;<code>SQL</code></p>
+      <p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" width="22" height="22" alt="" title="MongoDB" align="absmiddle">&nbsp;MongoDB</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <h4>Development Tools</h4>
+      <p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="22" height="22" alt="" title="Git" align="absmiddle">&nbsp;Git&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/github/64748B" width="22" height="22" alt="" title="GitHub" align="absmiddle">&nbsp;GitHub</p>
+    </td>
+  </tr>
+</table>
 
 ## Selected Projects
 
