@@ -3,7 +3,16 @@
 <h2 align="center">Backend Engineering &amp; AI Workflows</h2>
 
 <p align="center">
-  At <strong>Finarb</strong>, I build Python APIs and LangGraph workflows that power interactive dashboards in React.
+  <strong>My favourite part of a dashboard is what you can’t screenshot.</strong>
+</p>
+
+<p align="center">
+  At <strong>Finarb</strong>, I build FastAPI services and LangGraph workflows that power React dashboards.<br>
+  If a chart says sales doubled overnight, I want to know whether business boomed or a <code>JOIN</code> counted orders twice.
+</p>
+
+<p align="center">
+  <samp>The taxi and ferry above run on <a href="https://github.com/purna-dev/purna-dev/blob/main/kolkata.svg?plain=1">SVG and CSS</a>.</samp>
 </p>
 
 <p align="center">
