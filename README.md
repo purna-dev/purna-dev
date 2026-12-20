@@ -1,19 +1,14 @@
 <img src="./kolkata.svg" width="100%" alt="Purna Chandra Saren, software engineer in Kolkata. A yellow taxi crosses Howrah Bridge at dusk as a ferry passes below.">
 
-<h2 align="center">Backend Engineering &amp; AI Workflows</h2>
+<h2 align="center">Backend Engineering · Microservices · AI Workflows</h2>
 
-<p align="center">
-  <strong>My favourite part of a dashboard is what you can’t screenshot.</strong>
-</p>
+I'm a **Software Engineer at Finarb**, working across backend development, full-stack applications and AI workflows. My work includes building APIs, integrating databases and services, and connecting backend functionality to React interfaces.
 
-<p align="center">
-  At <strong>Finarb</strong>, I build FastAPI services and LangGraph workflows that power React dashboards.<br>
-  If a chart says sales doubled overnight, I want to know whether business boomed or a <code>JOIN</code> counted orders twice.
-</p>
+I work with **Python and FastAPI** for backend services and **LangChain and LangGraph** for AI workflow orchestration. Across my projects, I've also used Node.js, Express, TypeScript, PostgreSQL and MongoDB.
 
-<p align="center">
-  <samp>The taxi and ferry above run on <a href="https://github.com/purna-dev/purna-dev/blob/main/kolkata.svg?plain=1">SVG and CSS</a>.</samp>
-</p>
+My engineering focus is on **system design and microservices**, particularly defining service boundaries, designing API contracts and handling communication between services. I'm continuing to deepen these skills through practical development and system design study.
+
+### Technologies I've worked with
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" height="27" width="27" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;&nbsp;
@@ -23,6 +18,14 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" height="27" width="27" alt="React" title="React">&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" height="27" width="27" alt="Node.js" title="Node.js">
 </p>
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Python, FastAPI, Node.js, Express |
+| AI workflows | LangChain, LangGraph |
+| Databases | PostgreSQL, MongoDB, SQL |
+| Frontend | React, TypeScript, JavaScript |
+| Development tools | Git, GitHub |
 
 ## Selected Projects
 
