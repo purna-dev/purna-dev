@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Purna Chandra Saren · Software Engineer · Kolkata</title>
+  <desc id="desc">A yellow taxi crosses Howrah Bridge at dusk. A ferry glides along the Hooghly below.</desc>
+  <defs>
+    <radialGradient id="sky" cx="78%" cy="68%" r="63%" gradientTransform="translate(0 .29) scale(1 .72)">
+      <stop stop-color="#ff9257"/><stop offset=".23" stop-color="#f57351"/>
+      <stop offset=".44" stop-color="#77416a"/><stop offset=".70" stop-color="#26366a"/>
+      <stop offset="1" stop-color="#0a1e3c"/>
+    </radialGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#06172c"/><stop offset=".26" stop-color="#081c37" stop-opacity=".94"/>
+      <stop offset=".43" stop-color="#081c37" stop-opacity=".83"/><stop offset=".58" stop-color="#081c37" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffdc87"/><stop offset=".67" stop-color="#ff9348"/><stop offset="1" stop-color="#ff7237"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#194571"/><stop offset="1" stop-color="#06152b"/>
+    </linearGradient>
+    <linearGradient id="shine">
+      <stop stop-color="#ff7f4f" stop-opacity="0"/><stop offset=".5" stop-color="#ff935e"/>
+      <stop offset="1" stop-color="#ff7f4f" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="lamps" width="36" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 2h3m4 0h2m17 0h5" stroke="#ffad63" stroke-width="2"/>
+    </pattern>
+    <pattern id="windows" width="29" height="10" patternUnits="userSpaceOnUse">
+      <path d="M1 1v3m6-3v3m5-3v3m9-3v3" stroke="#ffd28c" stroke-width="2.3"/>
+    </pattern>
+    <pattern id="ripple" width="159" height="23" patternUnits="userSpaceOnUse">
+      <path d="M0 2h47m20 3h7m4 0h24m11 5h32M17 13h12m8-3h38m5 7h14m-79 2h43m76 1h25" stroke="#8ecff4" stroke-width="1.7"/>
+    </pattern>
+    <path id="city" d="M0 248v-14h12v-18h7v-5h9v5h4v14h10v-12h14v7h8v-21h18v-5h5v5h4v24h8v-11h9v-6h7v6h11v-21h15v35h13v-11h14v-5h4v5h13v-11h11v-3h4v3h5v15h11v-8h12v-13h6v-4h6v4h10v43z"/>
+    <g id="ghat">
+      <path fill="#081c38" d="M0 0v-21h9v-4h5v-6h5v6h5v8h12v-12h5v-10h3a16 16 0 0 1 10-15v-4h2v-7h2v7h2v4a16 16 0 0 1 10 15h3v10h5v12h12v-8h5v-6h5v6h5v4h9V0z"/>
+      <path d="M39-29h36m-32-9h28M0-16h114" stroke="#506895" stroke-width="2"/>
+      <path d="M8-11h96v10H8zm37-23h24v6H45z" fill="url(#windows)"/>
+    </g>
+    <g id="cantilever">
+      <!-- Half-span. The other shore mirrors this set of trusses. -->
+      <path d="M596 186L766 75l83 51h139" stroke="#081830" stroke-width="10" fill="none"/>
+      <path d="M596 182L766 71l83 51h139" stroke="#688bb0" stroke-width="2" fill="none"/>
+      <path d="M625 168v17l28-35v35l28-54v54l28-72v72l29-90v90l28-109v109l28-91v91l28-75v75l27-58v58l28-58v58l28-58v58l28-58v58l28-58v58l27-58
+               M625 168l28 17 28-54 28 54 29-90 28 90 28-91 28 91 27-58 28 58 28-58 28 58 28-58 27 58"
+            stroke="#0b203b" stroke-width="4.5" fill="none" stroke-linejoin="bevel"/>
+      <path d="M624 167l29 18 28-54 28 54 29-90 28 90 28-91 28 91 27-58 28 58 28-58 28 58 28-58 27 58" fill="none" stroke="#577197" stroke-width="1.5"/>
+      <path d="M762 71h8v136h-8zM753 201h26v6h-26zm-2 6h30l5 41h-40z" fill="#06172f"/>
+      <path d="M764 74v108m-12 28h27m-28 6h18m-21 18h17" fill="none" stroke="#47628a" stroke-width="2.5"/>
+    </g>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        #boat { animation: cross 48s linear infinite; }
+        #cab { animation: ride 19s linear infinite; }
+        #light { animation: shimmer 4s ease-in-out infinite alternate; }
+      }
+      @keyframes cross { from { transform: translateX(0); } to { transform: translateX(-1430px); } }
+      @keyframes ride { from { transform: translateX(0); } to { transform: translateX(770px); } }
+      @keyframes shimmer { to { opacity: .64; } }
+    </style>
+    <clipPath id="road"><path d="M580 160h700v26H580z"/></clipPath>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1280v320H0z"/>
+  <circle cx="988" cy="135" r="83" fill="url(#sun)"/>
+  <path d="M758 105h104l23-5h46l-17 4h34l-13 4H780zm308-29h72l29-6h33l-18 4h50l-31 5h-181zm-90 41h73l28-4h49l-15 6H968z" fill="#ffc2a2" opacity=".29"/>
+  <path d="M598 67h32l14-4h40l15-6h40l-25 6h44l-20 5H597zm492-33h33l20-5h17l6-3h36l-26 6h60l-23 4h-103z" fill="#8ca6d7" opacity=".2"/>
+  <g fill="#ffdfae">
+    <circle cx="650" cy="34" r="1.6"/><circle cx="507" cy="58" r="1.4"/>
+    <circle cx="1219" cy="53" r="1.7"/><circle cx="837" cy="36" r="1.4"/>
+    <circle cx="331" cy="34" r="1.3"/><circle cx="743" cy="96" r="1.2"/>
+    <path d="M575 72l1.3 5L581 78l-4.7 1-1.3 5-1-5-5-1 5-1zm527-27 1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>
+  </g>
+  <!-- Riverfront and bridge -->
+  <g fill="#302e57" opacity=".84">
+    <use xlink:href="#city" x="283" y="8"/><use xlink:href="#city" x="530" y="4"/>
+    <use xlink:href="#city" x="778"/><use xlink:href="#city" x="1026" y="3"/>
+  </g>
+  <path d="M0 262v-20h126v-12h48v8h156v-6h95v-6h49v4h41v-4h13v-5h23v17h64v-10h52v7h51v-6h20v9h53v-2h38v-12h29v9h33v-6h40v9h24v-5h18v-12h36v12h17v9h75v-14h30v-5h23v5h47v3h40v-9h15v-6h35v48z" fill="#091d39"/>
+  <use xlink:href="#ghat" x="565" y="245"/>
+  <use xlink:href="#ghat" transform="translate(1030 246) scale(.73)"/>
+  <path d="M365 232h126v8H365zm342 0h22v8h-22zm90 0h53v11h-53zm86 0h44v10h-44zm90-6h30v14h-30zm136 3h45v12h-45zm128-6h43v18h-43z" fill="url(#windows)"/>
+  <path d="M591 184h689v11H591z" fill="#07172c"/>
+  <path d="M592 188h688v5H592z" fill="url(#lamps)"/>
+  <path fill="#081830" d="M591 191h18v54h-18z"/>
+  <g clip-path="url(#road)">
+    <g id="cab">
+      <g id="taxi" transform="translate(1042 184)">
+        <path d="M0 0v-7l6-2 6-9h16l9 9 9 3v6" fill="#ffbb34"/>
+        <path d="M11-9l3-7h5v7zm11 0v-7h5l6 7z" fill="#112343"/>
+        <path stroke="#24577d" stroke-width="2" d="M0-5h43"/>
+        <circle cx="9" r="4" fill="#081631"/><circle cx="37" r="4" fill="#081631"/>
+        <circle cx="45" cy="-5" r="2" fill="#fff1be"/>
+      </g>
+      <use xlink:href="#taxi" x="-770"/>
+    </g>
+  </g>
+  <use xlink:href="#cantilever"/><use xlink:href="#cantilever" transform="translate(1976 0) scale(-1 1)"/>
+  <path stroke="#182944" stroke-width="3.5" d="M988 126v59"/>
+  <path stroke="#080f22" stroke-width="5" d="M0 245h1280"/>
+  <path d="M464 242h816v5H464z" fill="url(#lamps)"/>
+  <!-- Reflections and launch -->
+  <path fill="url(#water)" d="M0 247h1280v73H0z"/>
+  <path fill="url(#ripple)" opacity=".37" d="M0 247h1280v73H0z"/>
+  <path fill="url(#shine)" opacity=".74" d="M864 247h248l28 73H848z"/>
+  <path stroke="#061a37" opacity=".65" stroke-width="4" d="M735 250h63m-59 5h48m-31 7h46m-64 1h17m-8 9h36m-47 8h23m417-28h42m-59 10h48m-12 6h38m-56 9h25"/>
+  <g id="light" fill="none">
+    <path stroke="#ffbc66" stroke-width="3" d="M925 250h124m-97 6h41m8 0h38m-128 5h56m10 0h38m-67 6h63m16-3h16m-135 9h28m18-1h43m-73 8h71m-96 8h49m18-1h28m-60 9h48m-76 2h12m34 9h40m-86 5h27"/>
+    <path stroke="#ff8251" stroke-width="2" d="M598 252h22m6 2h7m-29 6h12m6 4h13m-45 6h24m40-18h19m-31 6h23m167-5h17m-10 5h9m217-5h30m-26 7h7m59-8h14m-18 7h9m-23 7h29m-20 10h9m124-21h14m-18 10h12"/>
+  </g>
+  <g id="boat">
+    <g id="ferry" transform="translate(1056 283)">
+      <path d="M87 1h59m-43 4h72m-54-8h20M4 4h92" fill="none" stroke="#b6d7e8" stroke-width="2"/>
+      <path fill="#061529" d="M0-9h98l-9 11H15zM10-10v-18h79v18zM5-28v-4h87v4zM38-32v-12h28v12zM35-44v-3h34v3z"/>
+      <path d="M16-13v-11m10 11v-11m10 11v-11m10 11v-11m10 11v-11m10 11v-11m10 11v-11m-31-11v-6m10 6v-6" stroke="#ffb45d" stroke-width="6"/>
+      <path d="M13-6h75" stroke="#e9643c" stroke-width="2"/>
+      <path d="M17 7h55m-28 4h39m-67 4h25m4 5h19" stroke="#091628" stroke-width="3"/>
+    </g>
+    <use xlink:href="#ferry" x="1430"/>
+  </g>
+  <path fill="url(#shade)" d="M0 0h1280v320H0z"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="54" y="151" font-size="54" letter-spacing="-1.9" font-weight="700" fill="#fff7ea">Purna Chandra Saren</text>
+    <text x="57" y="197" font-size="25" letter-spacing=".1" fill="#bdcee5">Software Engineer<tspan dx="16" fill="#ffb264">/</tspan><tspan dx="16">Kolkata</tspan></text>
+  </g>
+</svg>
