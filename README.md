@@ -1,4 +1,4 @@
-<img src="./kolkata.svg" width="100%" alt="Purna Chandra Saren, software engineer in Kolkata. A yellow taxi crosses Howrah Bridge at dusk as a ferry passes below.">
+<img src="./kolkata.svg" width="100%" alt="Purna Chandra Saren, software engineer. A yellow taxi crosses Howrah Bridge at dusk as a ferry passes below.">
 
 <h2 align="center">Backend Engineering · Microservices · AI Workflows</h2>
 
