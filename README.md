@@ -51,13 +51,13 @@ My engineering focus is on **system design and microservices**, particularly def
       <h3><a href="https://github.com/purna-dev/Job-listing">Job Listings API</a></h3>
       <p>Publish and edit job openings, then filter listings by job title and required skills.</p>
       <p><code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
-      <a href="https://github.com/purna-dev/Job-listing/blob/main/controller/jobs.js">View search logic →</a>
+      <a href="https://github.com/purna-dev/Job-listing/blob/main/controller/jobs.js">Search logic</a> · <a href="https://purna-dev.github.io/#playground">Try the filter →</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/purna-dev/fairbook---one-stop-paper-trading-platform.">Fairbook</a></h3>
       <p>Follow market prices, build a watchlist and simulate trades in the browser.</p>
       <p><code>TypeScript</code> <code>React</code> <code>Zustand</code></p>
-      <a href="https://github.com/purna-dev/fairbook---one-stop-paper-trading-platform./blob/main/src/hooks/useMoney.ts">View currency logic →</a>
+      <a href="https://github.com/purna-dev/fairbook---one-stop-paper-trading-platform./blob/main/src/hooks/useMoney.ts">Currency logic</a> · <a href="https://purna-dev.github.io/#fairbook">Try USD / INR →</a>
     </td>
   </tr>
 </table>
