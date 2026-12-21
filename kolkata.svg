@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="title desc">
-  <title id="title">Purna Chandra Saren · Software Engineer · Kolkata</title>
+  <title id="title">Purna Chandra Saren · Software Engineer</title>
   <desc id="desc">A yellow taxi crosses Howrah Bridge at dusk. A ferry glides along the Hooghly below.</desc>
   <defs>
     <radialGradient id="sky" cx="78%" cy="68%" r="63%" gradientTransform="translate(0 .29) scale(1 .72)">
@@ -120,6 +120,6 @@
   <path fill="url(#shade)" d="M0 0h1280v320H0z"/>
   <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
     <text x="54" y="151" font-size="54" letter-spacing="-1.9" font-weight="700" fill="#fff7ea">Purna Chandra Saren</text>
-    <text x="57" y="197" font-size="25" letter-spacing=".1" fill="#bdcee5">Software Engineer<tspan dx="16" fill="#ffb264">/</tspan><tspan dx="16">Kolkata</tspan></text>
+    <text x="57" y="197" font-size="25" letter-spacing=".1" fill="#bdcee5">Software Engineer</text>
   </g>
 </svg>
