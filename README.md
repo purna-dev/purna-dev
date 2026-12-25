@@ -1,18 +1,26 @@
 <img src="./kolkata.svg" width="100%" alt="Purna Chandra Saren, software engineer. A yellow taxi crosses Howrah Bridge at dusk as a ferry passes below.">
 
-<h2 align="center">Backend Engineering · Microservices · AI Workflows</h2>
+<h2 align="center">Backend engineering · Distributed systems · Applied ML</h2>
 
-I'm a **software engineer at Finarb**. I build APIs with Python and FastAPI, work with PostgreSQL, and connect those services to React interfaces. I use LangChain and LangGraph for workflows that process data with language models.
+I’m a software engineer at **Finarb**. I build APIs with Python, FastAPI and PostgreSQL, connect them to React interfaces, and use LangGraph for AI workflows.
 
-I’m studying how microservices recover from partial failures. If a database write succeeds but the response gets lost, how can the client retry without creating a duplicate?
+## Selected projects
+
+What happens when twenty people try to reserve the last three items? I built **LastUnit** to explore questions like this. Two parts of it now run independently as **OrderFlow** and **PredictOps**.
+
+| Project | What to look for | Read the test |
+| :--- | :--- | :--- |
+| [**LastUnit**](https://github.com/purna-dev/lastunit) | [PostgreSQL row locks](https://github.com/purna-dev/lastunit/blob/66ee828e7d9b7516ddf0b9d139b59e9ed41d3691/flashreserve/api.py#L67-L104) keep concurrent buyers from reserving the same unit. A retry returns the original receipt. | [20 buyers, 3 units](https://github.com/purna-dev/lastunit/blob/66ee828e7d9b7516ddf0b9d139b59e9ed41d3691/tests/test_system.py#L37-L63) |
+| [**OrderFlow**](https://github.com/purna-dev/orderflow) | A [checkout worker](https://github.com/purna-dev/orderflow/blob/47872b2d353b5d4a180e307452bce1f01b1ae0db/orderflow/saga.py#L110-L144) retries a simulated payment after a lost reply without charging the order twice. | [Lost reply and refund](https://github.com/purna-dev/orderflow/blob/47872b2d353b5d4a180e307452bce1f01b1ae0db/tests/test_orderflow.py#L54-L96) |
+| [**PredictOps**](https://github.com/purna-dev/predictops) | A [model registry](https://github.com/purna-dev/predictops/blob/e1c9c3e6183878f7ec85e4948dea4b2d6d2b2ec0/predictops/model.py#L172-L246) reuses a delivery-delay model when a spreadsheet’s rows are rearranged. A stale preview blocks training after a rollback. | [Snapshot comparison](https://github.com/purna-dev/predictops/blob/e1c9c3e6183878f7ec85e4948dea4b2d6d2b2ec0/tests/test_predictops.py#L81-L130) |
+
+[Walk through the six test scenarios on my portfolio →](https://purna-dev.github.io/#projects)
 
 ## Merged contributions
 
-- [Cloud Control Plane #11](https://github.com/arvenugopal/cloud-control-plane/pull/11) · Added optional pagination to the inventory API so existing clients still receive every match.
-- [Switchboard #106](https://github.com/abc000cool/switchboard/pull/106) · Fixed a bug that could let someone claim a task too early if a dependency ID was mistyped.
-- [Hono Feed #264](https://github.com/betterlib/hono-feed/pull/264) · Added runtime checks to keep missing episode and season numbers from appearing as `undefined` in podcast feeds.
-
-[Explore the code and tests on my portfolio →](https://purna-dev.github.io/#work)
+- [SQL Rewrite Scorecard #22](https://github.com/zuhalsicim/sql-rewrite-scorecard/pull/22) · Fixed a SQL rewrite check that could add an extra result when a nested query referenced a column from a left join.
+- [amux #4](https://github.com/study8677/amux/pull/4) · Kept an unfinished log line from pushing a complete event out of the reader’s results.
+- [Cloud Control Plane #12](https://github.com/arvenugopal/cloud-control-plane/pull/12) · Added an MCP tool that groups non-compliant resource IDs by owner and cloud in one query.
 
 ## Technologies I've worked with
 
@@ -49,26 +57,9 @@ I’m studying how microservices recover from partial failures. If a database wr
   </tr>
 </table>
 
-## Selected projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/purna-dev/Job-listing">Job Listings API</a></h3>
-      <p>Publish and edit job openings, then filter listings by job title and required skills.</p>
-      <p><code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
-      <a href="https://github.com/purna-dev/Job-listing/blob/main/controller/jobs.js">Search logic</a> · <a href="https://purna-dev.github.io/#playground">Try the filter →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/purna-dev/fairbook---one-stop-paper-trading-platform.">Fairbook</a></h3>
-      <p>Follow market prices, build a watchlist and simulate trades in the browser.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>Zustand</code></p>
-      <a href="https://github.com/purna-dev/fairbook---one-stop-paper-trading-platform./blob/main/src/hooks/useMoney.ts">Currency logic</a> · <a href="https://purna-dev.github.io/#fairbook">Try USD / INR →</a>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
+  <a href="https://purna-dev.github.io/">Portfolio</a>
+  &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/purna-chandra-saren-0376b0392/">LinkedIn</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/purna-dev?tab=repositories">All repositories</a>
