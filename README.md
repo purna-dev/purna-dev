@@ -2,13 +2,19 @@
 
 <h2 align="center">Backend Engineering · Microservices · AI Workflows</h2>
 
-I'm a **Software Engineer at Finarb**, working across backend development, full-stack applications and AI workflows. My work includes building APIs, integrating databases and services, and connecting backend functionality to React interfaces.
+I'm a **software engineer at Finarb**. I build APIs with Python and FastAPI, work with PostgreSQL, and connect those services to React interfaces. I use LangChain and LangGraph for workflows that process data with language models.
 
-I work with **Python and FastAPI** for backend services and **LangChain and LangGraph** for AI workflow orchestration. Across my projects, I've also used Node.js, Express, TypeScript, PostgreSQL and MongoDB.
+I’m studying how microservices recover from partial failures. If a database write succeeds but the response gets lost, how can the client retry without creating a duplicate?
 
-My engineering focus is on **system design and microservices**, particularly defining service boundaries, designing API contracts and handling communication between services. I'm continuing to deepen these skills through practical development and system design study.
+## Merged contributions
 
-### Technologies I've worked with
+- [Cloud Control Plane #11](https://github.com/arvenugopal/cloud-control-plane/pull/11) · Added optional pagination to the inventory API so existing clients still receive every match.
+- [Switchboard #106](https://github.com/abc000cool/switchboard/pull/106) · Fixed a bug that could let someone claim a task too early if a dependency ID was mistyped.
+- [Hono Feed #264](https://github.com/betterlib/hono-feed/pull/264) · Added runtime checks to keep missing episode and season numbers from appearing as `undefined` in podcast feeds.
+
+[Explore the code and tests on my portfolio →](https://purna-dev.github.io/#work)
+
+## Technologies I've worked with
 
 <table width="100%">
   <tr>
@@ -43,7 +49,7 @@ My engineering focus is on **system design and microservices**, particularly def
   </tr>
 </table>
 
-## Selected Projects
+## Selected projects
 
 <table>
   <tr>
